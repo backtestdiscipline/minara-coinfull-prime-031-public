@@ -38,7 +38,7 @@
 | 2024 | 231 / 258 / 310 | 79 | 51 | 38–49 |
 
 - B had 76–78 names on 24 days in January 2021 and 79 on the remaining 1,435. No day had fewer than 16 eligible names in any universe.
-- **27 of the 77 legible published tickers did not exist on Binance USD-M during 2021-01 → 2024-12** (e.g. HYPE, VIRTUAL, PENGU, FARTCOIN, TRUMP, SYRUP, ASTER, WLFI, PUMP). Others entered late (MORPHO on 2024-12-28). The published list is a 2026 artifact.
+- **27 of the 77 legible published tickers never became eligible in 2021-01 → 2024-12.** 22 were first listed on Binance USD-M in 2025–2026 (e.g. HYPE, TRUMP, SYRUP, ASTER, WLFI, PUMP). Five were listed in December 2024, too late to reach 30 days of history (AERO, SPX, VIRTUAL, PENGU, FARTCOIN). MORPHO became eligible only on 2024-12-28. The published list appears to be a fixed present-day list. (Corrected 2026-11-27 after publication review; the original text said all 27 were absent before 2025.)
 - Ticker reuse: Binance `LITUSDT` in 2021–24 was Litentry, while the 2026 vendor tile "LIT" may denote a different token. Universe A is therefore an approximation even as a descriptive diagnostic.
 
 ## Spread and depth evidence (execution hour, development dates)

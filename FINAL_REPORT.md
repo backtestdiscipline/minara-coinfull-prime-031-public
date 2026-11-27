@@ -11,7 +11,7 @@ Registered as Discovery 031 in the research workspace. Discoveries 029 and 030 w
 From the article, figures, strategy-page payload and the public documentation repo (`SOURCE_AUDIT.md`):
 
 - **Disclosed and confirmed:** Binance perpetual data; 79 names; daily ranking at UTC boundaries; long 8 / short 8; equal weight; 1.3× gross; 8% tolerance; five equally weighted z-scored factors; MA deviation used in the momentum direction.
-- **Universe:** 77 of 79 tickers legible from the treemap. It is a 2026 list: 27 of them did not exist on Binance in 2021–2024.
+- **Universe:** 77 of 79 tickers legible from the treemap. It appears to be a fixed present-day list: 27 of them could not enter a 2021–2024 test (22 listed only in 2025–2026, 5 in December 2024).
 - **Factor catalog definitions:** `std(volume,10d)`, `−mean(funding,3d)`, `−(close−MA20)/MA20`, `−R1`.
 - **Engine defaults:** a 2 bp "binance_perp tier 0" fee, which is Binance's maker rate, not taker; per-fill slippage and funding toggles; tolerance defined as an absolute target-versus-current weight difference.
 - **Live routing:** Hyperliquid or Lighter, not Binance.
@@ -54,7 +54,7 @@ Results for €5k and €10k agree within 0.3 points. By calendar year (fresh ac
 
 ## 7. Gross versus net
 
-Frictionless 0.65× returns were +47.5%/yr in development and +9.5% in 2024. Turnover is ≈190× equity per year (≈15 orders/day), so each basis point of per-side cost costs ≈1.9%/yr. Break-even per-side cost is 20.2 bp in development but **≈5 bp in 2024**. The 2024 spread sample shows median half-spreads of ~1–3 bp and thin top-of-book depth for the lower half of the universe.
+Frictionless 0.65× returns were +47.5%/yr in development and +9.5% in 2024. Turnover is ≈190× equity per year (≈15 orders/day), so each basis point of per-side cost is a drag of ≈1.9% of equity per year (≈2.2–2.7 points of CAGR in development). Break-even per-side cost is 20.2 bp in development but **≈5 bp in 2024**. The bookTicker spread sample (four 2023 development dates) shows median half-spreads of ~1–3 bp and thin top-of-book depth for the lower half of the universe.
 
 ## 8. Funding versus price
 
@@ -68,7 +68,7 @@ The strategy is a **mixture dominated by a funding-carry sleeve**. Funding cash 
 | B (PIT top-79) | +21.7% | −9.4% |
 | C (PIT top-51) | +36.6% | −10.0% |
 
-The development result is not survivorship-driven: the retrospective list did worst. The vendor's large 2024–2026 gains on its 2026 basket cannot be examined without the reserved period, and its universe contains 27 names that did not exist before 2025.
+The development result is not survivorship-driven: the retrospective list did worst. The vendor's large 2024–2026 gains on its 2026 basket cannot be examined without the reserved period, and its universe contains 27 names that could not enter a 2021–2024 test (22 listed in 2025–2026, 5 in December 2024).
 
 ## 10. Accounts of €5,000 and €10,000
 
@@ -118,3 +118,7 @@ Preregistered order of STOP codes:
 5. **FRAGILE_FACTOR_SELECTION: yes.**
 
 **STOP — FRAGILE_FACTOR_SELECTION.** The disclosed mechanism contains real cross-sectional information. It beats random rankings by ~26–58 points per year. But that information is a Binance funding-carry effect concentrated in the 2021 bull market. Two of the five disclosed factors work against it, it vanished after costs in 2024, and its drawdowns are three times the 15% limit at the reduced-risk exposure. It does not satisfy the capital, return and risk requirements, and independent OOS testing is not justified.
+
+## Corrections
+
+2026-11-27, after the publication review: §2, §7 and §9 previously said all 27 unavailable published tickers were absent before 2025. Five were listed in December 2024, too late to qualify; no result changes. §7's spread sample is from 2023 development dates, not 2024. The per-basis-point cost figure is a drag on equity, not on CAGR.
