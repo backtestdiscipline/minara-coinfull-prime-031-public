@@ -48,3 +48,8 @@ axes[0].yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
 fig.suptitle("Primary (Universe B, 0.65×, Base cost): daily drawdown, constant-FX EUR", x=0.01, ha="left", color=INK, fontsize=12)
 fig.tight_layout(rect=(0, 0, 1, 0.93)); fig.savefig(os.path.join(OUT, "drawdown_primary.png"), dpi=150); fig.savefig(os.path.join(OUT, "drawdown_primary.svg")); plt.close(fig)
 print("figures written")
+# strip trailing whitespace from SVG lines (matplotlib emits it; keeps downstream diff checks clean)
+for name in ("equity_curves.svg", "drawdown_primary.svg"):
+    p = os.path.join(OUT, name)
+    txt = "\n".join(line.rstrip() for line in open(p).read().split("\n"))
+    open(p, "w").write(txt)

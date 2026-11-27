@@ -26,7 +26,7 @@ The study was designed, implemented and run with an AI coding agent under my dir
 
 ## What is not included
 
-This is a fresh public snapshot of the private study repository at commit `361fc9f5acdc7e3146d766f00dd6f592a73384ee`, not its Git history. Every file is byte-identical to that commit except three. This `README.md` is new, and the study's own README is included unchanged as `STUDY_README.md`. `LICENSE` and `NOTICE` are added.
+This is a fresh public snapshot of the private study repository at commit `32d4523ae4f8710bc3c59c55b6621060f345e149`, not its Git history. Every file is byte-identical to that commit except three. This `README.md` is new, and the study's own README is included unchanged as `STUDY_README.md`. `LICENSE` and `NOTICE` are added.
 
 **Withheld files.**
 - Minara's copyrighted material (`sources/`: the article HTML, figures, strategy-page payload, factor-catalog extracts and documentation copies). `SOURCE_AUDIT.md` lists their URLs and SHA-256 hashes.
