@@ -1,0 +1,67 @@
+{
+ "top5_dev_contributors_excluded": [
+  "LUNAUSDT",
+  "GALAUSDT",
+  "SOLUSDT",
+  "TRBUSDT",
+  "RUNEUSDT"
+ ],
+ "dev_c10_bootstrap_cagr_constfx": {
+  "p05": -0.08437485582378312,
+  "p50": 0.21445401184032076,
+  "p95": 0.6319123942505934,
+  "prob_ge_8pct": 0.75,
+  "prob_gt_0": 0.8732
+ },
+ "dev_regime_mean_daily_bps": {
+  "btc_60d_up": 15.641894645731389,
+  "btc_60d_down": -4.200430199330728,
+  "days_up": 580,
+  "days_down": 514
+ },
+ "dev_worst_day": {
+  "date": "2022-06-08",
+  "ret": -0.13595751601770378
+ },
+ "dev_best_day": {
+  "date": "2022-05-12",
+  "ret": 0.06857116699212451
+ },
+ "dev_beta_btc": -0.034004729848506415,
+ "dev_c16_bootstrap_cagr_constfx": {
+  "p05": -0.18168872399206668,
+  "p50": 0.08361117311584365,
+  "p95": 0.4546562502751322,
+  "prob_ge_8pct": 0.5088,
+  "prob_gt_0": 0.6804
+ },
+ "val_c10_bootstrap_cagr_constfx": {
+  "p05": -0.4623405549902412,
+  "p50": -0.10966539704382233,
+  "p95": 0.5885285795425966,
+  "prob_ge_8pct": 0.2872,
+  "prob_gt_0": 0.3702
+ },
+ "val_regime_mean_daily_bps": {
+  "btc_60d_up": 8.461184904166938,
+  "btc_60d_down": -21.64447804408738,
+  "days_up": 237,
+  "days_down": 126
+ },
+ "val_worst_day": {
+  "date": "2024-02-28",
+  "ret": -0.054379595679117765
+ },
+ "val_best_day": {
+  "date": "2024-11-23",
+  "ret": 0.03926292805832676
+ },
+ "val_beta_btc": -0.0579689823614213,
+ "val_c16_bootstrap_cagr_constfx": {
+  "p05": -0.5190114761368244,
+  "p50": -0.20282250971455396,
+  "p95": 0.42541152713319624,
+  "prob_ge_8pct": 0.1952,
+  "prob_gt_0": 0.2574
+ }
+}

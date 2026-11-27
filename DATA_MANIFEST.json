@@ -1,0 +1,102 @@
+{
+ "discovery": "031",
+ "study": "minara-coinfull-prime-031",
+ "retrieved_utc": "2026-11-27",
+ "observation_boundary": {
+  "first": "2020-10-01T00:00:00Z",
+  "last_exclusive": "2024-12-30T00:00:00Z",
+  "reason": "MoneyZG BTCUSDT reserve warm-up begins 2024-12-30 06:20 UTC; 2025+ reserved portfolio-wide"
+ },
+ "market_sources": [
+  {
+   "name": "Binance USD-M 1h klines",
+   "url": "https://data.binance.vision/data/futures/um/{monthly,daily}/klines/<SYM>/1h/",
+   "coverage": "monthly 2020-10..2024-11, daily 2024-12-01..2024-12-29",
+   "verification": "publisher .CHECKSUM sha256"
+  },
+  {
+   "name": "Binance USD-M funding rates",
+   "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/<SYM>/",
+   "coverage": "monthly 2020-10..2024-11",
+   "verification": "publisher .CHECKSUM sha256"
+  },
+  {
+   "name": "Binance USD-M funding rates (Dec 2024)",
+   "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=<SYM>&startTime=1733011200000&endTime=1735516799999",
+   "coverage": "2024-12-01..2024-12-29T23:59:59.999Z",
+   "verification": "sha256 of saved response"
+  },
+  {
+   "name": "Binance spot EURUSDT 1d klines",
+   "url": "https://data.binance.vision/data/spot/{monthly,daily}/klines/EURUSDT/1d/",
+   "coverage": "2020-10..2024-12-29",
+   "verification": "publisher .CHECKSUM sha256"
+  },
+  {
+   "name": "Binance USD-M bookTicker (spread sample)",
+   "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/<SYM>/",
+   "coverage": "4 development dates x 6 symbols",
+   "verification": "publisher .CHECKSUM sha256"
+  },
+  {
+   "name": "ECB EUR/USD reference rate",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2020-10-01&endPeriod=2024-12-27&format=csvdata",
+   "file": "data/meta/ecb_eurusd.csv",
+   "use": "cross-check only"
+  },
+  {
+   "name": "Binance USD-M exchangeInfo snapshot",
+   "url": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+   "file": "data/meta/exchangeInfo_2026-11-27.json",
+   "use": "lot step and minimum notional only; never eligibility"
+  }
+ ],
+ "download_status_counts": {
+  "ok": 28513
+ },
+ "archive_hash_list": {
+  "file": "data/meta/archive_sha256.tsv",
+  "entries": 28537,
+  "sha256": "37415b4a4dbd8a0ce3544e8785808e86acc31f74d4e487ab56b6c39aa8f07925"
+ },
+ "derived_cache": {
+  "data/cache/data_quality.json": "c0b5866da152efcfe288a33b0b222164f352147c08a3067344822c99a4570c63",
+  "data/cache/funding.parquet": "4d20492b866113718015083aeaff5f85b0de63c6ca0558b2a69fe34cd549d6ef",
+  "data/cache/fx_eurusdt.parquet": "06093f070da1b44a9e820045a44c9cf68c5889bda534242547fabc6f4b04fe12",
+  "data/cache/hourly_close.parquet": "4a3ff2314416fc6a3e797123dd4d114ab4edfd400d912f1285d47a0f82bcaa7a",
+  "data/cache/hourly_high.parquet": "f3076df1cf16c3c29e5d2f717ac0d9ae5ca47a5cb38339cb2771c834675892af",
+  "data/cache/hourly_low.parquet": "01a63aeced27f2d7c7d593a5b662f9659cefa65ad95b2d3f67da6c8e38644d0a",
+  "data/cache/hourly_open.parquet": "551305874eb87aedc334a43bd8e33e67f3b2f4bcd1c5d6e8dd9259118dd9f2f6",
+  "data/cache/hourly_qvol.parquet": "09782a2cf87ae6336ed71f48227ce0fa4b40f19f6dc9a3d68463558b9e901ee6",
+  "data/cache/hourly_vol.parquet": "d96e41cf14f35ccf9d27368ea86645ef01c850f543785f325199ab1639cc50ce"
+ },
+ "meta_files": {
+  "data/meta/archive_sha256.tsv": "37415b4a4dbd8a0ce3544e8785808e86acc31f74d4e487ab56b6c39aa8f07925",
+  "data/meta/download.out": "5c1cf80e54225b3ff6d29b1ba4921e6cb436818147d7152b9ab1871204f5dffe",
+  "data/meta/download_log.json": "471b91f37d95da010542fe5cb8062b46185d8c4405e5e3295a44f351f046dca8",
+  "data/meta/ecb_eurusd.csv": "edb7828bf27bbea9976233484834375e05f2ecbb96333132e331adca41c32331",
+  "data/meta/exchangeInfo_2026-11-27.json": "e31bb6145041590b23512c28c8c41d4128262c2ecd6c84081379f8b27d1d3975",
+  "data/meta/inventory.json": "081219e56a52bd7d8c0f158f8382c2c8a7fa1cd4aa234bbda437aaafff6e111f",
+  "data/meta/inventory.log": "4f959e8b839ae6e1d5f132eb7e018a0a4d108faa4e0b0745458280fcae14461f",
+  "data/meta/symbols_funding.json": "1fe88469c76e67e916e9f8e5eac74ca82cff87dc9c454a4e6b6206450e695f57",
+  "data/meta/symbols_klines.json": "883f83dbc67cd693c4b8ec7cc0f3d04b2ed3aeca902b20ad1d696ec18f5376a2"
+ },
+ "vendor_sources": {
+  "sources/article_text.txt": "8c969dbf1604d08950acfea7a376e16241a5141d84ac7243170f0aeeff3889c2",
+  "sources/docs_extract/README.md": "4b8ff950272aa66cb663e0477ddaf9c27cea63cde955ee446f5d5dd1bbfa5d4e",
+  "sources/docs_extract/create-cross-sectional-strategies.md": "f0f17638b1659b6f2847e188f0c58cb02305a703a889e58171b9a2ce15ac55a9",
+  "sources/docs_extract/evaluate-a-strategy.md": "0e5ee7a18482a618f3d826e54902a9220598911523ec683100d0197448bb937b",
+  "sources/docs_extract/trading-fees.md": "b317c33c814ee9388edfd700db42ad50407a0cc865f73aadde5321fb756a64f2",
+  "sources/engine_strings_extract.json": "2f556b4de9a51b17d06ec000ca9c4f4d608f9b00d7255601b781f14339f93a33",
+  "sources/factor_catalog_extract.json": "d917f11bb1d5d68b48feb5c495a13642cba2ca34d14dfad6b05f8e1fb31bff4c",
+  "sources/factor_catalog_full.json": "81947e88230753a97d08258f1d46b79730b68cfd08100a40c7f60a1057440c81",
+  "sources/images/figure-01-1.jpg": "8334e2cf7f77607ff1deed412de69c2dd160b9b09570756f4740c77b4791f50a",
+  "sources/images/figure-02-1.jpg": "77f1cb67ac830cfcd7cda2222d1ba1b8acd630df45f20b973fe22708aa46ed2e",
+  "sources/images/figure-03-1.jpg": "3f2a19597e2a9c6295fa07f6e4a0e8649c8a049e344c9b24287bf35b9cf2b957",
+  "sources/images/figure-04-1.jpg": "4dcbfc1618564f88064f8f7400cc5f6485694c2ef53b7d4d4b7e701ba963f76c",
+  "sources/images/og_strategy.png": "394ae0356d78dc5cc226472ad51918e49a4f287abad93ac830f43830ed80d1b8",
+  "sources/raw/blog.html": "66cdc5d327573e539ad6fbebfba19d17cdded22b530ff42eebc9b9ad824490e1",
+  "sources/raw/strategy_page.html": "152529d66920cff14d98e8244310a46b4a886eed9d69cc7b550d0bd159865294"
+ },
+ "terms": "Binance public data archive (data.binance.vision) is Binance's provided bulk-download channel; data kept private, not redistributed."
+}

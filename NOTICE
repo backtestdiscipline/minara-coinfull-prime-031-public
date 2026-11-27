@@ -1,0 +1,13 @@
+Minara CoinFull Prime independent replication (Discovery 031) — notices
+
+Copyright 2026 Mikhail Klemin. The original Python source in cfp/, scripts/ and tests/ is licensed under the Apache License 2.0; see LICENSE.
+
+Sources:
+- Binance public data archive (data.binance.vision) and Binance USD-M public REST endpoints: klines, funding rates, bookTicker. Not redistributed here.
+- European Central Bank euro foreign exchange reference rates (cross-check only).
+- Hyperliquid and Lighter public market metadata (venue counts only; payloads not redistributed).
+- Minara (minara.ai) public article, strategy page and documentation, cited for criticism and review. No Minara material is redistributed beyond short attributed quotations.
+
+Backtest Discipline calculated the universes, factors, simulated portfolios, returns and aggregates. These derived analytical results (results/, figures and statistics in the study documents) are offered under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), with credit to Backtest Discipline and the sources above, consistent with the Binance Vision Dataset Terms for derived data.
+
+This notice does not relicense source data, provider data or third-party text. No raw or reconstructed price or funding series is distributed here. Neither Binance, Minara nor any other provider endorses this work.

@@ -1,0 +1,73 @@
+{
+ "integrity": {
+  "rows": 6734500,
+  "duplicates": 0,
+  "conflicting_duplicates": 0,
+  "misaligned": 0,
+  "missing_hours_inside_span": 15988,
+  "zero_volume_hours": 268613,
+  "symbols": 373
+ },
+ "symbols_by_year": {
+  "2020": 81,
+  "2021": 139,
+  "2022": 165,
+  "2023": 256,
+  "2024": 358
+ },
+ "universe_size_days": {
+  "B<16": 0,
+  "B16-78": 24,
+  "B=79": 1435,
+  "C<16": 0,
+  "C16-50": 0,
+  "C=51": 1459,
+  "A<16": 0,
+  "A>=16": 1459
+ },
+ "fx": {
+  "eurusdt_days": 1551,
+  "first": "2020-10-01 00:00:00+00:00",
+  "last": "2024-12-29 00:00:00+00:00",
+  "missing_calendar_days": 0,
+  "mean_abs_diff_vs_ecb_pct": 0.361448003331649,
+  "max_abs_diff_vs_ecb_pct": 2.129797066505934
+ },
+ "funding_symbols": 370,
+ "funding_symbols_with_gap_gt_9h": 2,
+ "funding_total_gaps_gt_9h": 2,
+ "instruments_without_funding": [
+  "BNXUSDTSETTLED",
+  "MINAUSDTSETTLED",
+  "TLMUSDTSETTLED"
+ ],
+ "universe_A_never_eligible_by_2024": [
+  "VVVUSDT",
+  "FARTCOINUSDT",
+  "KAITOUSDT",
+  "SPXUSDT",
+  "XPLUSDT",
+  "ZORAUSDT",
+  "AEROUSDT",
+  "PAXGUSDT",
+  "SUSDT",
+  "SYRUPUSDT",
+  "HYPEUSDT",
+  "MONUSDT",
+  "STABLEUSDT",
+  "VIRTUALUSDT",
+  "CCUSDT",
+  "AVNTUSDT",
+  "METUSDT",
+  "0GUSDT",
+  "SKYUSDT",
+  "WLFIUSDT",
+  "PUMPUSDT",
+  "FOGOUSDT",
+  "ASTERUSDT",
+  "TRUMPUSDT",
+  "MEGAUSDT",
+  "PENGUUSDT",
+  "SKRUSDT"
+ ]
+}
